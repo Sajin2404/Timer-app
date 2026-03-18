@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>25:00 - Focus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Focus</h1>
+            <p class="subtitle">Stay calm and productive.</p>
+        </header>
+
+        <main>
+            <div class="mode-selector">
+                <button class="mode-btn active" data-mode="pomodoro">Pomodoro</button>
+                <button class="mode-btn" data-mode="shortBreak">Short Break</button>
+                <button class="mode-btn" data-mode="longBreak">Long Break</button>
+            </div>
+
+            <div class="timer-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1495364141860-b0d03eccd065?auto=format&fit=crop&q=80&w=250" alt="Aesthetic Timer Decoration" class="timer-decoration-img">
+            </div>
+
+            <div class="timer-display">
+                <div class="time-circle" id="timeCircle">
+                    <span id="time" class="time-text">25:00</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn" class="control-btn primary">Start</button>
+                <button id="pauseBtn" class="control-btn" style="display:none;">Pause</button>
+                <button id="resetBtn" class="control-btn secondary">Reset</button>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
